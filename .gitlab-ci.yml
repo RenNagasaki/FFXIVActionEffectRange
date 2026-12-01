@@ -21,6 +21,7 @@ privacy-gate:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
     - if: $CI_COMMIT_TAG
 
+# site-check: not-listed
 mirror-to-github:
   stage: mirror
   image: alpine/git:latest
