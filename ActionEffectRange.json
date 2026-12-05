@@ -10,6 +10,6 @@
     "UI"
   ],
   "ImageUrls": "",
-  "IconUrl": "",
+  "IconUrl": "https://raw.githubusercontent.com/RenNagasaki/FFXIVActionEffectRange/main/ActionEffectRange.png",
   "Changelog": "Update: Dalamud API15 compatibility; fix crash when searching actions in the settings"
 }
