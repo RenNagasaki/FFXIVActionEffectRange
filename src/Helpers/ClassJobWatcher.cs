@@ -27,7 +27,7 @@ namespace ActionEffectRange.Helpers
 
         private static void OnFrameworkUpdate(IFramework framework)
         {
-            if (ClientState.LocalContentId == 0) return;
+            if (PlayerState.ContentId == 0) return;
             if (LocalPlayer == null) return;
             CheckClassJobChange(CurrentClassJobId);
         }

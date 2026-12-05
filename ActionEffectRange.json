@@ -11,5 +11,5 @@
   ],
   "ImageUrls": "",
   "IconUrl": "",
-  "Changelog": "Update: Dalamud API13 compatibility"
+  "Changelog": "Update: Dalamud API15 compatibility; fix crash when searching actions in the settings"
 }

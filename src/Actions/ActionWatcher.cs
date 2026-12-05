@@ -614,7 +614,7 @@ namespace ActionEffectRange.Actions
         private static void OnClassJobChangedClearCache(uint classJobId)
             => ClearSeqRecordCache();
 
-        private static void OnTerritoryChangedClearCache(ushort terr)
+        private static void OnTerritoryChangedClearCache(uint terr)
             => ClearSeqRecordCache();
 
 

@@ -36,6 +36,8 @@ namespace ActionEffectRange
         [PluginService]
         internal static IObjectTable ObejctTable { get; private set; } = null!;
         [PluginService]
+        internal static IPlayerState PlayerState { get; private set; } = null!;
+        [PluginService]
         internal static IBuddyList BuddyList { get; private set; } = null!;
         [PluginService]
         internal static IPluginLog PluginLog { get; private set; } = null!;
@@ -85,6 +87,7 @@ namespace ActionEffectRange
             IFramework framework,
             IClientState clientState,
             IObjectTable objectTable,
+            IPlayerState playerState,
             IDataManager dataManager,
             ISigScanner sigScanner,
             IGameInteropProvider gameInteropProvider,
@@ -98,6 +101,7 @@ namespace ActionEffectRange
             Framework = framework;
             ClientState = clientState;
             ObejctTable = objectTable;
+            PlayerState = playerState;
             BuddyList = buddyList;
             PluginLog = log;
             Config = pluginInterface.GetPluginConfig() as Configuration 
@@ -131,7 +135,7 @@ namespace ActionEffectRange
             InConfig = true;
         }
 
-        private static void CheckTerritory(ushort terr)
+        private static void CheckTerritory(uint terr)
         {
             if (IsPvPZone)
             {
