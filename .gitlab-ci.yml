@@ -9,6 +9,8 @@
 include:
   - project: private/claude
     file: tools/ci/privacy-gate.gitlab-ci.yml
+  - project: private/claude
+    file: tools/ci/site-check.gitlab-ci.yml
 
 stages:
   - privacy
@@ -21,7 +23,6 @@ privacy-gate:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
     - if: $CI_COMMIT_TAG
 
-# site-check: not-listed
 mirror-to-github:
   stage: mirror
   image: alpine/git:latest

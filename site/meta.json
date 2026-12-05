@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "type": "plugin",
+  "slug": "actioneffectrange",
+  "name": "ActionEffectRange",
+  "platforms": ["FFXIV"],
+  "license": "LicenseRef-AllRightsReserved",
+  "links": {
+    "source": "https://github.com/RenNagasaki/FFXIVActionEffectRange",
+    "issues": "https://github.com/RenNagasaki/FFXIVActionEffectRange/issues"
+  },
+  "internalName": "ActionEffectRange",
+  "icon": "[ICON]"
+}
